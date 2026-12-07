@@ -15,8 +15,13 @@ CircularStatisticsMultipleSampleTests(
   plotHeight = 320,
   plotWidth = 480,
   watsonWheeler = TRUE,
-  watsonWilliams = FALSE
+  watsonWilliams = FALSE,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Circular Multiple-Sample Tests
