@@ -1,0 +1,177 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Aaron Bahde and Philipp Berens (2019). University of Tuebingen.",
+    "Gerald Russell and Daniel Levitin (2007). An Extended Table of Probability Values for Raos Spacing Test.",
+    "Ulric Lund and Claudio Agostinelli (2017). Circular (Version 0.4-93): Circular Statistics [R Package]."
+  ],
+  "data": [
+    {
+      ".footnotes": {
+        "testName": [
+          1
+        ]
+      },
+      "alpha": 0.01,
+      "criticalValue": 176.01,
+      "level": "August",
+      "p": null,
+      "statistic": 142,
+      "testName": "Rao's spacing",
+      "variable": "WindDirection"
+    },
+    {
+      "alpha": null,
+      "criticalValue": null,
+      "level": "August",
+      "p": 0.3435420536354299,
+      "statistic": 0.23250475729075534,
+      "testName": "Rayleigh",
+      "variable": "WindDirection"
+    },
+    {
+      "alpha": null,
+      "criticalValue": null,
+      "level": "August",
+      "p": 0.7516041697541759,
+      "statistic": -0.10830842754954076,
+      "testName": "V against 180",
+      "variable": "WindDirection"
+    },
+    {
+      ".footnotes": {
+        "testName": [
+          1
+        ]
+      },
+      "alpha": 0.01,
+      "criticalValue": 176.01,
+      "level": "July",
+      "p": null,
+      "statistic": 255,
+      "testName": "Rao's spacing",
+      "variable": "WindDirection"
+    },
+    {
+      "alpha": null,
+      "criticalValue": null,
+      "level": "July",
+      "p": 8.493427427151e-08,
+      "statistic": 0.9040879684817501,
+      "testName": "Rayleigh",
+      "variable": "WindDirection"
+    },
+    {
+      "alpha": null,
+      "criticalValue": null,
+      "level": "July",
+      "p": 0.09444214358121714,
+      "statistic": 0.20858617197904714,
+      "testName": "V against 180",
+      "variable": "WindDirection"
+    },
+    {
+      ".footnotes": {
+        "testName": [
+          1
+        ]
+      },
+      "alpha": 0.01,
+      "criticalValue": 176.01,
+      "level": "September",
+      "p": null,
+      "statistic": 190,
+      "testName": "Rao's spacing",
+      "variable": "WindDirection"
+    },
+    {
+      "alpha": null,
+      "criticalValue": null,
+      "level": "September",
+      "p": 8.573436579374739e-05,
+      "statistic": 0.6498684196842428,
+      "testName": "Rayleigh",
+      "variable": "WindDirection"
+    },
+    {
+      "alpha": null,
+      "criticalValue": null,
+      "level": "September",
+      "p": 0.0001969084079708564,
+      "statistic": 0.5427706586798744,
+      "testName": "V against 180",
+      "variable": "WindDirection"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All statistics are calculated on a normalized period of 2π."
+    },
+    {
+      "cols": [
+        "testName"
+      ],
+      "myOrder": 18,
+      "rows": [
+        "WindDirection August rao",
+        "WindDirection July rao",
+        "WindDirection September rao"
+      ],
+      "symbol": 0,
+      "text": "The Rao spacing test was run with α = 0.01, so please compare the statistics to the critical value."
+    }
+  ],
+  "name": "oneSampleTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "testName",
+        "title": "Test",
+        "type": "string"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "alpha",
+        "title": "α",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "criticalValue",
+        "title": "Critical",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "statistic",
+        "title": "Statistic",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Uniformity Tests"
+}
