@@ -33,10 +33,6 @@ test_that("September plot matches", {
 })
 
 test_that("Circular Descriptives table results match", {
-  table <- results[["results"]][["circularDescriptivesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("August", 297.764156553961, 0, 20, 1.70812446425806, "WindDirection",
-                                      "July", 256.660861072305, 0, 20, 0.449062608233807, "WindDirection",
-                                      "September", 146.636758210424, 0, 20, 0.928423790991417, "WindDirection"
-                                 ))
+  table <- results[["results"]][["circularDescriptivesTable"]]
+  jaspTools::expect_snapshot_table(table, "circular-descriptives")
 })

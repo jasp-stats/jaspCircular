@@ -12,10 +12,8 @@ results <- jaspTools::runAnalysis("CircularStatisticsMultipleSampleTests", "ElNi
 
 
 test_that("One-way ANOVA table results match", {
-  table <- results[["results"]][["oneWayAnovaTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(4, "Month", 4.78970330421411e-08, "Watson-Wheeler", 39.7873158803935)
-                                 )
+  table <- results[["results"]][["oneWayAnovaTable"]]
+  jaspTools::expect_snapshot_table(table, "one-way-anova")
 })
 
 test_that("Analysis works with period of 1", {
@@ -67,11 +65,8 @@ test_that("Harrison-Kanji test leaves out rows with a missing factor", {
     b     = factor(c("u", "u", "u", "v", "v", "v", "u", "u", "u", "v", "v", "v", NA, NA, "v", NA))
   )
   results <- jaspTools::runAnalysis("CircularStatisticsMultipleSampleTests", data, options)
-  table <- results[["results"]][["twoWayAnovaTable"]][["data"]]
+  snapshotTableNode <- results[["results"]][["twoWayAnovaTable"]]
+  table <- snapshotTableNode[["data"]]
   # Reference values: the Harrison-Kanji formulas computed directly on the 12 complete rows.
-  jaspTools::expect_equal_tables(table,
-                                 list(11.5971401753832, 2, "a", 0.00303188697979009,
-                                      7.09871323102259, 2, "b", 0.0287431265883022,
-                                      0.266046761582614, 1, "Interaction", 0.605996051562103)
-                                 )
+  jaspTools::expect_snapshot_table(snapshotTableNode, "harrison-kanji-test-leaves-out-rows-with-a-missing-factor")
 })

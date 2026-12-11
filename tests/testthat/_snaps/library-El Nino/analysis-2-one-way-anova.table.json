@@ -1,0 +1,73 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Aaron Bahde and Philipp Berens (2019). University of Tuebingen.",
+    "Ulric Lund and Claudio Agostinelli (2017). Circular (Version 0.4-93): Circular Statistics [R Package]."
+  ],
+  "data": [
+    {
+      "df": 4,
+      "fac": "Month",
+      "p": 4.7897033042141195e-08,
+      "testName": "Watson-Wheeler",
+      "w": 39.787315880393464
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All statistics are calculated on a normalized period of 2π."
+    },
+    {
+      "cols": [
+        "df"
+      ],
+      "myOrder": 16,
+      "rows": null,
+      "symbol": 0,
+      "text": "The degrees of freedom of the χ²-distribution to which W is compared."
+    }
+  ],
+  "name": "oneWayAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "fac",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "name": "testName",
+        "title": "Test",
+        "type": "string"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3",
+        "name": "w",
+        "title": "W",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "One-way ANOVA"
+}

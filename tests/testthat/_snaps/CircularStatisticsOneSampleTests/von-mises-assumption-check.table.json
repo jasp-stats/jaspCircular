@@ -1,0 +1,96 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Aaron Bahde and Philipp Berens (2019). University of Tuebingen.",
+    "R. A. Lockhart and M. A. Stephens (1985). Tests of Fit for the Von Mises Distribution.",
+    "Ulric Lund and Claudio Agostinelli (2017). Circular (Version 0.4-93): Circular Statistics [R Package]."
+  ],
+  "data": [
+    {
+      ".footnotes": {
+        "kappa": [
+          0
+        ]
+      },
+      "alpha": 0.01,
+      "critical": 0.09,
+      "kappa": 0.47814457477441347,
+      "level": "August",
+      "statistic": 0.04039971953331896,
+      "variable": "WindDirection"
+    },
+    {
+      "alpha": 0.01,
+      "critical": 0.164,
+      "kappa": 5.502286114918709,
+      "level": "July",
+      "statistic": 0.0644792434618744,
+      "variable": "WindDirection"
+    },
+    {
+      "alpha": 0.01,
+      "critical": 0.128,
+      "kappa": 1.7314268317443968,
+      "level": "September",
+      "statistic": 0.06429295047424154,
+      "variable": "WindDirection"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "kappa"
+      ],
+      "myOrder": 17,
+      "rows": [
+        "WindDirection August"
+      ],
+      "symbol": 0,
+      "text": "Do not trust a significant result where κ is small (< 1). The data could rather be uniform."
+    }
+  ],
+  "name": "vonMisesCheckTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "alpha",
+        "title": "α",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "critical",
+        "title": "Critical",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "statistic",
+        "title": "U²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kappa",
+        "title": "Est. κ",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Von Mises Assumption Check"
+}
