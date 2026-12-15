@@ -1,0 +1,67 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Aaron Bahde and Philipp Berens (2019). University of Tuebingen.",
+    "D. Harrison, G.K Kanji and R. J. Gadsden (2016). Analysis of Variance for Circular Data.",
+    "Ulric Lund and Claudio Agostinelli (2017). Circular (Version 0.4-93): Circular Statistics [R Package]."
+  ],
+  "data": [
+    {
+      "chi": 11.597140175383196,
+      "df": 2,
+      "fac": "a",
+      "p": 0.003031886979790066
+    },
+    {
+      "chi": 7.098713231022592,
+      "df": 2,
+      "fac": "b",
+      "p": 0.028743126588302137
+    },
+    {
+      "chi": 0.26604676158260987,
+      "df": 1,
+      "fac": "Interaction",
+      "p": 0.6059960515621053
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All statistics are calculated on a normalized period of 2π. Estimated κ is 0.35 (< 2). The respective routine was run."
+    }
+  ],
+  "name": "twoWayAnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "fac",
+        "title": "Cases",
+        "type": "string"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3",
+        "name": "chi",
+        "title": "χ²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Two-way ANOVA (Harrison-Kanji Test)"
+}

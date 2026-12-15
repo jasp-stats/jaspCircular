@@ -1,0 +1,96 @@
+{
+  "casesAcrossColumns": true,
+  "citation": [
+    "Aaron Bahde and Philipp Berens (2019). University of Tuebingen.",
+    "Ulric Lund and Claudio Agostinelli (2017). Circular (Version 0.4-93): Circular Statistics [R Package]."
+  ],
+  "data": [
+    {
+      "level": "July",
+      "meanDirection": 256.6608610723052,
+      "nInvalidObs": 0,
+      "nValidObs": 20,
+      "stdDev": 0.449062608233807,
+      "variable": "WindDirection"
+    },
+    {
+      "level": "August",
+      "meanDirection": 297.7641565539614,
+      "nInvalidObs": 0,
+      "nValidObs": 20,
+      "stdDev": 1.7081244642580613,
+      "variable": "WindDirection"
+    },
+    {
+      "level": "September",
+      "meanDirection": 146.6367582104244,
+      "nInvalidObs": 0,
+      "nValidObs": 20,
+      "stdDev": 0.9284237909914171,
+      "variable": "WindDirection"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "If not stated otherwise, all values are calculated on a normalized period of 2π."
+    },
+    {
+      "cols": [
+        "meanDirection",
+        "median",
+        "range"
+      ],
+      "myOrder": 28,
+      "rows": null,
+      "symbol": 0,
+      "text": "Value is shown with respect to the original period."
+    }
+  ],
+  "name": "circularDescriptivesTable",
+  "overTitle": true,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "level",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "nValidObs",
+        "title": "Valid",
+        "type": "integer"
+      },
+      {
+        "name": "nInvalidObs",
+        "title": "Missing",
+        "type": "integer"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "dp:3",
+        "name": "meanDirection",
+        "title": "Mean Direction",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "stdDev",
+        "title": "Standard Deviation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Circular Descriptives"
+}
