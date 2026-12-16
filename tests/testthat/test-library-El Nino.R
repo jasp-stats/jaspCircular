@@ -6,7 +6,7 @@ context("Library: El Nino")
 test_that("CircularStatisticsDescriptives (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "El Nino.jasp")
+  jaspFile <- jaspTools::examplePath("El Nino.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspCircular::CircularStatisticsDescriptives(
           data = NULL,
@@ -40,7 +40,7 @@ test_that("CircularStatisticsDescriptives (analysis 1) results match", {
 test_that("CircularStatisticsMultipleSampleTests (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "El Nino.jasp")
+  jaspFile <- jaspTools::examplePath("El Nino.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspCircular::CircularStatisticsMultipleSampleTests(
           data = NULL,
