@@ -12,10 +12,8 @@ results <- jaspTools::runAnalysis("CircularStatisticsMultipleSampleTests", "ElNi
 
 
 test_that("One-way ANOVA table results match", {
-  table <- results[["results"]][["oneWayAnovaTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(4, "Month", 4.78970330421411e-08, "Watson-Wheeler", 39.7873158803935)
-                                 )
+  table <- results[["results"]][["oneWayAnovaTable"]]
+  jaspTools::expect_snapshot_table(table, "one-way-anova")
 })
 
 test_that("Analysis works with period of 1", {
@@ -50,4 +48,25 @@ test_that("Analysis throws an error for too concentrated data", {
   results <- jaspTools::runAnalysis("CircularStatisticsMultipleSampleTests", data, options)
   testthat::expect(isTRUE(results[["results"]][["error"]]),
                    "Analysis failed to check for too concentrated data")
+})
+
+test_that("Harrison-Kanji test leaves out rows with a missing factor", {
+  options <- jaspTools::analysisOptions("CircularStatisticsMultipleSampleTests")
+  options$dependent <- "angle"
+  options$fixedFactors <- c("a", "b")
+  options$period <- "custom"
+  options$customPeriod <- 360
+  options$harrisonKanji <- TRUE
+  # 12 complete rows, then 2 rows missing only b (with a level of a that occurs nowhere else),
+  # a row missing only a, and a row missing both.
+  data <- data.frame(
+    angle = c(20, 45, 70, 300, 340, 10, 120, 160, 95, 200, 250, 175, 30, 60, 290, 180),
+    a     = factor(c("x", "x", "x", "x", "x", "x", "y", "y", "y", "y", "y", "y", "z", "z", NA, NA)),
+    b     = factor(c("u", "u", "u", "v", "v", "v", "u", "u", "u", "v", "v", "v", NA, NA, "v", NA))
+  )
+  results <- jaspTools::runAnalysis("CircularStatisticsMultipleSampleTests", data, options)
+  snapshotTableNode <- results[["results"]][["twoWayAnovaTable"]]
+  table <- snapshotTableNode[["data"]]
+  # Reference values: the Harrison-Kanji formulas computed directly on the 12 complete rows.
+  jaspTools::expect_snapshot_table(snapshotTableNode, "harrison-kanji-test-leaves-out-rows-with-a-missing-factor")
 })
