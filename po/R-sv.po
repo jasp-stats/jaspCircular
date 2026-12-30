@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspCircular 0.96.3\n"
 "POT-Creation-Date: 2026-04-22 03:44\n"
-"PO-Revision-Date: 2026-12-30 19:12+0000\n"
+"PO-Revision-Date: 2026-12-30 19:13+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -15,7 +15,7 @@ msgstr ""
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Circular Descriptives"
-msgstr ""
+msgstr "Beskrivande cirkulär statistik"
 
 msgid "Valid"
 msgstr "Giltiga"
@@ -24,10 +24,10 @@ msgid "Missing"
 msgstr "Bortfall"
 
 msgid "Mean Direction"
-msgstr ""
+msgstr "Medelriktning"
 
 msgid "Mean Resultant Length"
-msgstr ""
+msgstr "Medelresultantens längd"
 
 msgid "Median"
 msgstr "Median"
@@ -46,39 +46,47 @@ msgstr "<em>Anm.</em>"
 
 msgid "If not stated otherwise, all values are calculated on a normalized period of 2π."
 msgstr ""
+"Om inget annat anges beräknas alla värden för en normaliserad period på 2π."
 
 msgid "Value is shown with respect to the original period."
-msgstr ""
+msgstr "Värdet visas i förhållande till den ursprungliga perioden."
 
 msgid "Aaron Bahde and Philipp Berens (2019). University of Tuebingen."
-msgstr ""
+msgstr "Aaron Bahde and Philipp Berens (2019). University of Tuebingen."
 
 msgid "Ulric Lund and Claudio Agostinelli (2017). Circular (Version 0.4-93): Circular Statistics [R Package]."
 msgstr ""
+"Ulric Lund and Claudio Agostinelli (2017). Circular (Version 0.4-93): "
+"Circular Statistics [R Package]."
 
 msgid "Circular Descriptives Plots"
-msgstr ""
+msgstr "Diagram för beskrivande cirkulär statistik"
 
 msgid "The plotting depends on some of the calculations (e.g. the mean direction). But the calculations returned the following error: %s"
 msgstr ""
+"Diagrammet kräver vissa beräkningar (t.ex. medelriktningen), men "
+"beräkningarna gav följande fel: %s"
 
 msgid "The plotting for this set-up failed with: %s"
-msgstr ""
+msgstr "Det gick inte att rita diagrammet med dessa inställningar: %s"
 
 msgid "The data of the dependent variable %1$s grouped on factor %2$s exceeds the tolerance for the concentration. The data shows almost zero variance. Did you maybe specify the wrong period?"
 msgstr ""
+"Data för den beroende variabeln %1$s, grupperade efter faktorn %2$s, "
+"överskrider toleransen för koncentrationen. Data har en varians nära noll. "
+"Kan du ha angett fel period?"
 
 msgid "Watson-Williams"
-msgstr ""
+msgstr "Watson–Williams"
 
 msgid "Watson-Wheeler"
-msgstr ""
+msgstr "Watson–Wheeler"
 
 msgid "One-way ANOVA"
-msgstr ""
+msgstr "Envägs-ANOVA"
 
 msgid "Cases"
-msgstr ""
+msgstr "Observationer"
 
 msgid "Test"
 msgstr "Test"
@@ -90,10 +98,10 @@ msgid "F"
 msgstr "F"
 
 msgid "df1"
-msgstr ""
+msgstr "fg1"
 
 msgid "df2"
-msgstr ""
+msgstr "fg2"
 
 msgid "W"
 msgstr "W"
@@ -102,91 +110,110 @@ msgid "df"
 msgstr "fg"
 
 msgid "All statistics are calculated on a normalized period of 2%s."
-msgstr ""
+msgstr "Alla statistiska mått beräknas för en normaliserad period på 2%s."
 
 msgid "The degrees of freedom of the %1$s%2$s-distribution to which W is compared."
-msgstr ""
+msgstr "Frihetsgraderna för den %1$s%2$s-fördelning som W jämförs med."
 
 msgid "<em>Warning.</em>"
-msgstr ""
+msgstr "<em>Varning.</em>"
 
 msgid "Concentration parameters (%1$s) not equal between the groups of factor %2$s. The Watson-Williams test might not be applicable."
 msgstr ""
+"Koncentrationsparametrarna (%1$s) är inte lika mellan grupperna för faktorn "
+"%2$s. Watson–Williams-testet kanske inte är tillämpligt."
 
 msgid "Some groups of factor %s contain less than 10 measurements. The Watson-Wheeler test might not be applicable."
 msgstr ""
+"Vissa grupper för faktorn %s innehåller färre än 10 mätningar. Watson–"
+"Wheeler-testet kanske inte är tillämpligt."
 
 msgid "Two-way ANOVA (Harrison-Kanji Test)"
-msgstr ""
+msgstr "Tvåvägs-ANOVA (Harrison–Kanji-test)"
 
 msgid "Sum of Square"
-msgstr ""
+msgstr "Kvadratsumma"
 
 msgid "Mean Square"
-msgstr ""
+msgstr "Medelkvadrat"
 
 msgid "Estimated %1$s is %2$s (> 2). The respective routine was run."
-msgstr ""
+msgstr "Det skattade värdet för %1$s är %2$s (> 2). Motsvarande rutin kördes."
 
 msgid "Estimated %1$s is %2$s (< 2). The respective routine was run."
-msgstr ""
+msgstr "Det skattade värdet för %1$s är %2$s (< 2). Motsvarande rutin kördes."
 
 msgid "D. Harrison, G.K Kanji and R. J. Gadsden (2016). Analysis of Variance for Circular Data."
 msgstr ""
+"D. Harrison, G.K Kanji and R. J. Gadsden (2016). Analysis of Variance for "
+"Circular Data."
 
 msgid "The data of the variable %1$s on level %2$s exceeds the tolerance for the concentration. The data shows almost zero variance. Did you maybe specify the wrong period?"
 msgstr ""
+"Data för variabeln %1$s på nivån %2$s överskrider toleransen för "
+"koncentrationen. Data har en varians nära noll. Kan du ha angett fel period?"
 
 msgid "The data of the variable %s exceeds the tolerance for the concentration. The data shows almost zero variance. Did you maybe specify the wrong period?"
 msgstr ""
+"Data för variabeln %s överskrider toleransen för koncentrationen. Data har "
+"en varians nära noll. Kan du ha angett fel period?"
 
 msgid "Rao's spacing"
-msgstr ""
+msgstr "Raos avståndstest"
 
 msgid "Rayleigh"
-msgstr ""
+msgstr "Rayleigh"
 
 msgid "V against %s"
-msgstr ""
+msgstr "V mot %s"
 
 msgid "Rao's Spacing"
-msgstr ""
+msgstr "Raos avståndstest"
 
 msgid "Estimated %s is infinite, could not compute results. Your data is too concentrated to calculate the assumption check."
 msgstr ""
+"Det skattade värdet för %s är oändligt. Resultaten kunde inte beräknas. Data "
+"är alltför koncentrerade för att kontrollen av antagandet ska kunna beräknas."
 
 msgid "Uniformity Tests"
-msgstr ""
+msgstr "Test av likformighet"
 
 msgid "Variable"
-msgstr ""
+msgstr "Variabel"
 
 msgid "Level"
-msgstr ""
+msgstr "Nivå"
 
 msgid "Critical"
-msgstr ""
+msgstr "Kritiskt värde"
 
 msgid "Statistic"
 msgstr "Teststorhet"
 
 msgid "Gerald Russell and Daniel Levitin (2007). An Extended Table of Probability Values for Raos Spacing Test."
 msgstr ""
+"Gerald Russell and Daniel Levitin (2007). An Extended Table of Probability "
+"Values for Raos Spacing Test."
 
 msgid "The Rao spacing test was run with %1$s = %2$s, %3$s"
-msgstr ""
+msgstr "Raos avståndstest kördes med %1$s = %2$s, %3$s"
 
 msgid "Von Mises Assumption Check"
-msgstr ""
+msgstr "Kontroll av von Mises-antagandet"
 
 msgid "Est. %s"
-msgstr ""
+msgstr "Skattat %s"
 
 msgid "R. A. Lockhart and M. A. Stephens (1985). Tests of Fit for the Von Mises Distribution."
 msgstr ""
+"R. A. Lockhart and M. A. Stephens (1985). Tests of Fit for the Von Mises "
+"Distribution."
 
 msgid "Do not trust a significant result where %s is small (< 1). The data could rather be uniform."
 msgstr ""
+"Ett signifikant resultat bör inte betraktas som tillförlitligt när %s är "
+"litet (< 1). Data kan i stället vara likformigt fördelade."
 
 msgid "The test is run with %1$s = %2$s, so please compare the statistics to the critical value."
 msgstr ""
+"Testet körs med %1$s = %2$s, så jämför teststorheten med det kritiska värdet."
