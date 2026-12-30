@@ -2,23 +2,26 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspCircular 0.96.3\n"
 "POT-Creation-Date: 2026-04-22 03:44\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-30 19:12+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspcircular-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Circular Descriptives"
 msgstr ""
 
 msgid "Valid"
-msgstr ""
+msgstr "Giltiga"
 
 msgid "Missing"
-msgstr ""
+msgstr "Bortfall"
 
 msgid "Mean Direction"
 msgstr ""
@@ -27,19 +30,19 @@ msgid "Mean Resultant Length"
 msgstr ""
 
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Standardavvikelse"
 
 msgid "Variance"
-msgstr ""
+msgstr "Varians"
 
 msgid "Range"
-msgstr ""
+msgstr "Variationsbredd"
 
 msgid "<em>Note.</em>"
-msgstr ""
+msgstr "<em>Anm.</em>"
 
 msgid "If not stated otherwise, all values are calculated on a normalized period of 2π."
 msgstr ""
@@ -78,13 +81,13 @@ msgid "Cases"
 msgstr ""
 
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "F"
-msgstr ""
+msgstr "F"
 
 msgid "df1"
 msgstr ""
@@ -93,10 +96,10 @@ msgid "df2"
 msgstr ""
 
 msgid "W"
-msgstr ""
+msgstr "W"
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "All statistics are calculated on a normalized period of 2%s."
 msgstr ""
@@ -165,7 +168,7 @@ msgid "Critical"
 msgstr ""
 
 msgid "Statistic"
-msgstr ""
+msgstr "Teststorhet"
 
 msgid "Gerald Russell and Daniel Levitin (2007). An Extended Table of Probability Values for Raos Spacing Test."
 msgstr ""
