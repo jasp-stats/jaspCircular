@@ -464,7 +464,7 @@ CircularStatisticsOneSampleTestsInternal <- function(jaspResults, dataset, optio
     }
   }
   if (options$rao)
-    oneSampleTable$addFootnote(message = gettextf("The Rao spacing test was run with %1$s = %2$s, %3$s", "\u03B1", options$raoAlpha, "so please compare the statistics to the critical value."), colNames = "testName", rowNames = rowNamesForRaoFootnote)
+    oneSampleTable$addFootnote(message = gettextf("The Rao spacing test was run with %1$s = %2$s, so please compare the statistics to the critical value.", "\u03B1", options$raoAlpha), colNames = "testName", rowNames = rowNamesForRaoFootnote)
 }
 
 .circularTestsOneSampleCreateTableVonMises <-function (jaspResults, dataset, options, circularTestsOneSampleVonMisesTestResults, ready){
